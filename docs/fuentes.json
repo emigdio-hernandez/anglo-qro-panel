@@ -414,6 +414,15 @@
       "media_type": "application/pdf",
       "path": "pdfs/a88d66fec7c5-2026-11-30-kermes-2026-2.pdf",
       "url": "https://emigdio-hernandez.github.io/anglo-qro-panel/pdfs/a88d66fec7c5-2026-11-30-kermes-2026-2.pdf"
+    },
+    {
+      "sha256": "9646dfc48a89c25ffc1935ac09659cdd19e407df673df84989a095849ab85638",
+      "title": "2026-12-03_apoyo-a-casa-hogar.pdf",
+      "pages": 2,
+      "source_type": "pdf",
+      "media_type": "application/pdf",
+      "path": "pdfs/9646dfc48a89-2026-12-03-apoyo-a-casa-hogar.pdf",
+      "url": "https://emigdio-hernandez.github.io/anglo-qro-panel/pdfs/9646dfc48a89-2026-12-03-apoyo-a-casa-hogar.pdf"
     }
   ],
   "documents": [
@@ -830,6 +839,15 @@
       "media_type": "application/pdf",
       "path": "pdfs/a88d66fec7c5-2026-11-30-kermes-2026-2.pdf",
       "url": "https://emigdio-hernandez.github.io/anglo-qro-panel/pdfs/a88d66fec7c5-2026-11-30-kermes-2026-2.pdf"
+    },
+    {
+      "sha256": "9646dfc48a89c25ffc1935ac09659cdd19e407df673df84989a095849ab85638",
+      "title": "2026-12-03_apoyo-a-casa-hogar.pdf",
+      "pages": 2,
+      "source_type": "pdf",
+      "media_type": "application/pdf",
+      "path": "pdfs/9646dfc48a89-2026-12-03-apoyo-a-casa-hogar.pdf",
+      "url": "https://emigdio-hernandez.github.io/anglo-qro-panel/pdfs/9646dfc48a89-2026-12-03-apoyo-a-casa-hogar.pdf"
     }
   ]
 }
